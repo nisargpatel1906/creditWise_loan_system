@@ -71,11 +71,11 @@ The dataset contains **162+ loan applications** with the following features:
 ## Project Structure
 
 ```
-CreditWise_Loan_System p1/
+creditWise_loan_system/
 │
+├── .gitignore                     # Git ignore rules
 ├── creditWise_loan_system.ipynb   # Main Jupyter Notebook (full pipeline)
 ├── loan_approval_data.csv         # Raw dataset
-├── CreditWise Loan System.pdf     # Project brief / problem statement
 └── README.md                      # Project documentation (this file)
 ```
 
